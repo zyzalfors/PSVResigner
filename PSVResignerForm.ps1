@@ -91,7 +91,7 @@ class PSVResignerForm : System.Windows.Forms.Form {
 
         try {
             [PSVResigner]::ResignPSV($this.PSVPath)
-            [System.Windows.Forms.MessageBox]::Show("Save resigned", "Information", [System.Windows.Forms.MessageBoxButtons]::OK, [System.Windows.Forms.MessageBoxIcon]::Information)
+            [void] [System.Windows.Forms.MessageBox]::Show("Save resigned", "Information", [System.Windows.Forms.MessageBoxButtons]::OK, [System.Windows.Forms.MessageBoxIcon]::Information)
             $this.PrintPSV()
         }
         catch {
